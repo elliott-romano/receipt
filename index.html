@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DARKROOM ENGINEERING — Receipt Generator</title>
+  <link rel="stylesheet" href="style.css?v=2" />
+  <!-- Replica Mono LL (Lineto) is the only typeface — self-hosted from /fonts. -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-row"><span class="k">DARKROOM ENGINEERING</span><span class="v">receipt generator</span></div>
+    <div class="hud-row"><span class="k">design</span><span class="v" id="hud-design">—</span></div>
+    <div class="hud-row"><span class="k">seed</span><span class="v" id="hud-seed">—</span></div>
+    <hr />
+    <div class="hud-keys">
+      <div><kbd>←</kbd> <kbd>→</kbd> browse series</div>
+      <div><kbd>R</kbd> reseed &nbsp; <kbd>T</kbd> next template</div>
+      <div><kbd>G</kbd> gallery &nbsp; <kbd>S</kbd> save png</div>
+      <div><kbd>scroll</kbd> pan</div>
+    </div>
+  </div>
+
+  <!-- module order matters: utilities first, sketch last. ?v= busts caches -->
+  <script src="src/util.js?v=2"></script>
+  <script src="src/glyphs.js?v=2"></script>
+  <script src="src/ascii.js?v=2"></script>
+  <script src="src/decor.js?v=2"></script>
+  <script src="src/receipt.js?v=2"></script>
+  <script src="src/data.js?v=2"></script>
+  <script src="src/templates.js?v=2"></script>
+  <script src="src/render.js?v=2"></script>
+  <script src="src/sketch.js?v=2"></script>
+</body>
+</html>

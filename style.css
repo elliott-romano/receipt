@@ -1,0 +1,76 @@
+/* ------------------------------------------------------------------ *
+ *  DARKROOM ENGINEERING — thermal receipt generator
+ *  Replica is commercial (Lineto); supply the woff2 files in /fonts.
+ * ------------------------------------------------------------------ */
+
+/* Replica Mono LL (Lineto) — the single typeface for this project.
+   Only the Regular weight ships in the desktop delivery, so bold headings
+   use the browser's synthetic bold of the same file. */
+@font-face {
+  font-family: "Replica Mono";
+  src: url("fonts/ReplicaMonoLL-Regular.woff") format("woff"),
+       url("fonts/ReplicaMonoLL-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --bg: #17181b;
+  --panel: rgba(20, 21, 24, 0.82);
+  --line: #2c2e33;
+  --ink: #cdd0d4;
+  --dim: #6b6f76;
+  --accent: #d8ff3e;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Replica Mono", monospace;
+  overflow: hidden;
+}
+
+canvas { display: block; }
+
+#hud {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  z-index: 10;
+  width: 232px;
+  padding: 14px 16px 12px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(6px);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
+  user-select: none;
+}
+
+#hud hr { border: none; border-top: 1px solid var(--line); margin: 10px 0; }
+
+.hud-row { display: flex; justify-content: space-between; gap: 10px; }
+.hud-row .k { color: var(--dim); text-transform: uppercase; letter-spacing: 0.08em; }
+.hud-row .v { color: var(--ink); text-align: right; }
+.hud-row:first-child .k { color: var(--accent); font-weight: 700; }
+
+.hud-keys { color: var(--dim); display: grid; gap: 4px; }
+
+kbd {
+  display: inline-block;
+  min-width: 14px;
+  padding: 1px 5px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: #212226;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 10px;
+  text-align: center;
+}

@@ -1,0 +1,10 @@
+# Commercial Replica Mono (Lineto) — licensed to you, but do NOT commit the
+# font binaries to a shared/public repo. They live locally in /fonts.
+# Remove these lines only if this repo is private and your license permits it.
+fonts/*.otf
+fonts/*.ttf
+fonts/*.woff
+fonts/*.woff2
+
+# macOS
+.DS_Store
